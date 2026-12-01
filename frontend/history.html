@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your history — MediGuide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,560;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top" id="siteHeader"></header>
+
+  <section class="hero">
+    <h1>Your history</h1>
+    <p>Every symptom check you've run, newest first. Tap one to see the full result again.</p>
+  </section>
+
+  <div class="block">
+    <p class="loading-note" id="loadingNote">Loading your history…</p>
+    <div id="historyList"></div>
+
+    <div class="empty-state" id="historyEmpty" style="display:none;">
+      <span class="serif">No checks yet</span>
+      <p>Run your first symptom check and it'll show up here.</p>
+      <p style="margin-top:18px;"><a class="nav-link" href="index.html">Check symptoms →</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <strong>This is a demo prototype.</strong> History is stored for your account only and used solely to re-display your own past checks.
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/history.js"></script>
+</body>
+</html>

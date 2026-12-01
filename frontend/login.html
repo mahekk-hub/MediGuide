@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — MediGuide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,560;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="auth-wrap">
+
+  <div class="brand" style="justify-content:center; display:flex;">
+    <div class="brand-mark"></div>
+    <div>
+      <span class="brand-name">MediGuide</span>
+      <span class="brand-tag">AI Symptom Checker</span>
+    </div>
+  </div>
+
+  <div class="auth-card">
+    <div class="auth-tabs">
+      <div class="auth-tab active" id="tabLogin">Log in</div>
+      <div class="auth-tab" id="tabRegister">Create account</div>
+    </div>
+
+    <div class="form-alert" id="authAlert"></div>
+
+    <!-- Log in -->
+    <form id="loginForm">
+      <div class="form-field">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" required autocomplete="email">
+      </div>
+      <div class="form-field">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required autocomplete="current-password">
+      </div>
+      <button class="auth-submit" type="submit">Log in</button>
+      <p class="auth-switch">New here? <button type="button" data-switch="register">Create an account</button></p>
+    </form>
+
+    <!-- Register -->
+    <form id="registerForm" style="display:none;">
+      <div class="role-tabs">
+        <div class="role-tab active" data-role="patient">I'm a Patient</div>
+        <div class="role-tab" data-role="doctor">I'm a Doctor</div>
+      </div>
+      <div class="form-field">
+        <label for="registerName">Full name</label>
+        <input type="text" id="registerName" required autocomplete="name">
+      </div>
+      <div class="form-field">
+        <label for="registerEmail">Email</label>
+        <input type="email" id="registerEmail" required autocomplete="email">
+      </div>
+      <div class="form-field">
+        <label for="registerPassword">Password</label>
+        <input type="password" id="registerPassword" required minlength="6" autocomplete="new-password">
+      </div>
+      <button class="auth-submit" type="submit">Create account</button>
+      <p class="auth-switch">Already have an account? <button type="button" data-switch="login">Log in</button></p>
+    </form>
+  </div>
+
+  <footer style="margin-top:30px; text-align:center;">
+    Demo prototype — do not enter real medical information.
+  </footer>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

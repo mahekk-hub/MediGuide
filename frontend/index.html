@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediGuide — AI Symptom Checker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,560;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top" id="siteHeader"></header>
+
+  <section class="hero">
+    <h1 id="heroGreeting">What's going on?</h1>
+    <p>Tell us what you're feeling. We'll estimate what it could be, how urgent it is, which specialist to see, and where to go nearby.</p>
+
+    <div class="input-card">
+      <div class="chips" id="chips"></div>
+      <div class="type-row">
+        <input type="text" id="symptomInput" placeholder="Type a symptom, e.g. chest pain" autocomplete="off">
+        <button class="add-btn" id="addBtn" type="button" aria-label="Add symptom">+</button>
+        <div class="autocomplete-list" id="autocompleteList"></div>
+      </div>
+      <div class="suggest-label">Common symptoms</div>
+      <div class="suggest-pills" id="suggestPills"></div>
+
+      <div class="loc-field">
+        <label for="locationInput">Your location (for nearby hospitals)</label>
+        <input type="text" id="locationInput" placeholder="e.g. Tambaram, Chennai">
+      </div>
+
+      <div class="submit-row">
+        <button class="submit-btn" id="submitBtn" type="button">Check symptoms</button>
+        <span class="submit-hint" id="submitHint">Add at least one symptom</span>
+      </div>
+      <div class="form-alert" id="checkError"></div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>This is a demo prototype.</strong> Predictions, specialist mapping, urgency scoring, and hospital listings use a small simulated knowledge base for illustration — none of it is real medical guidance or real hospital data. If this were a real emergency, call your local emergency number immediately.
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/symptom.js"></script>
+</body>
+</html>

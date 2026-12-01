@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your results — MediGuide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,560;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top" id="siteHeader"></header>
+
+  <p class="loading-note" id="loadingNote">Loading your result…</p>
+
+  <section id="resultContent" style="display:none;">
+
+    <div class="urgency-banner" id="urgencyBanner">
+      <div class="dot"></div>
+      <div>
+        <h3 id="urgencyTitle">—</h3>
+        <p id="urgencyText">—</p>
+      </div>
+    </div>
+
+    <div class="block">
+      <p class="section-label">Possible conditions</p>
+      <div id="diseaseList"></div>
+    </div>
+
+    <div class="block">
+      <p class="section-label">Suggested specialist</p>
+      <div class="specialist-card">
+        <div class="specialist-icon"></div>
+        <div>
+          <div class="specialist-title">Based on your top match</div>
+          <div class="specialist-name" id="specialistName">—</div>
+          <div class="specialist-desc" id="specialistDesc"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <p class="section-label">Nearby hospitals</p>
+      <div id="hospitalList"></div>
+    </div>
+
+    <div class="reset-row">
+      <button class="reset-btn" id="newCheckBtn" type="button">Start a new check</button>
+      <span class="submit-hint" id="resultMeta"></span>
+    </div>
+  </section>
+
+  <footer>
+    <strong>This is a demo prototype.</strong> Predictions, specialist mapping, urgency scoring, and hospital listings use a small simulated knowledge base for illustration — none of it is real medical guidance or real hospital data. If this were a real emergency, call your local emergency number immediately.
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/result.js"></script>
+</body>
+</html>

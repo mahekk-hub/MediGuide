@@ -1,0 +1,14 @@
+{
+  "specialists": [
+    { "name": "General Physician", "description": "First point of contact for most everyday illnesses." },
+    { "name": "Cardiologist", "description": "Heart and cardiovascular system specialist." },
+    { "name": "Neurologist", "description": "Brain, spine and nervous system specialist." },
+    { "name": "General Surgeon", "description": "Performs surgical procedures for acute conditions." },
+    { "name": "Gastroenterologist", "description": "Digestive system and gut health specialist." },
+    { "name": "Pulmonologist", "description": "Lungs and respiratory system specialist." },
+    { "name": "ENT Specialist", "description": "Ear, nose and throat specialist." },
+    { "name": "Urologist", "description": "Urinary tract and male reproductive system specialist." },
+    { "name": "Dermatologist", "description": "Skin, hair and nail specialist." },
+    { "name": "Psychiatrist", "description": "Mental health and emotional wellbeing specialist." }
+  ]
+}

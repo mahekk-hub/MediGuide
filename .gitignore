@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Database (generated at runtime)
+backend/database/app.db
+*.db
+
+# ML artifacts that are safe to regenerate (keep the shipped ones if you
+# prefer a ready-to-run checkout; uncomment below to always regenerate)
+# ml/saved_models/*.pkl
+# ml/dataset/symptoms_disease.csv
+
+# Environment / secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node (if any tooling is added later)
+node_modules/

@@ -1,0 +1,113 @@
+{
+  "red_flag_symptoms": [
+    "chest pain",
+    "shortness of breath",
+    "slurred speech",
+    "facial drooping",
+    "sudden weakness",
+    "severe abdominal pain",
+    "severe headache",
+    "confusion",
+    "fainting"
+  ],
+  "diseases": [
+    {
+      "name": "Influenza (Flu)",
+      "specialist": "General Physician",
+      "symptoms": ["fever", "cough", "fatigue", "body ache", "chills", "sore throat", "headache"],
+      "severity": 2,
+      "description": "A common viral respiratory infection with systemic symptoms."
+    },
+    {
+      "name": "Common Cold",
+      "specialist": "General Physician",
+      "symptoms": ["runny nose", "sneezing", "sore throat", "cough", "mild fever", "congestion"],
+      "severity": 1,
+      "description": "A mild, self-limiting upper respiratory viral infection."
+    },
+    {
+      "name": "Migraine",
+      "specialist": "Neurologist",
+      "symptoms": ["headache", "nausea", "light sensitivity", "vision changes"],
+      "severity": 2,
+      "description": "A recurring headache disorder often with sensory disturbance."
+    },
+    {
+      "name": "Angina / Cardiac Chest Pain",
+      "specialist": "Cardiologist",
+      "symptoms": ["chest pain", "shortness of breath", "sweating", "arm pain", "dizziness", "fatigue"],
+      "severity": 5,
+      "description": "Reduced blood flow to the heart muscle; can signal a cardiac emergency."
+    },
+    {
+      "name": "Hypertensive Crisis",
+      "specialist": "Cardiologist",
+      "symptoms": ["severe headache", "blurred vision", "chest pain", "shortness of breath", "nosebleed"],
+      "severity": 5,
+      "description": "A dangerous spike in blood pressure requiring urgent evaluation."
+    },
+    {
+      "name": "Acute Appendicitis",
+      "specialist": "General Surgeon",
+      "symptoms": ["abdominal pain", "severe abdominal pain", "nausea", "vomiting", "fever", "loss of appetite"],
+      "severity": 4,
+      "description": "Inflammation of the appendix; often needs urgent surgical care."
+    },
+    {
+      "name": "Gastroenteritis",
+      "specialist": "Gastroenterologist",
+      "symptoms": ["nausea", "vomiting", "diarrhea", "abdominal pain", "fever"],
+      "severity": 2,
+      "description": "Inflammation of the stomach and intestines, usually infectious."
+    },
+    {
+      "name": "Asthma Exacerbation",
+      "specialist": "Pulmonologist",
+      "symptoms": ["shortness of breath", "wheezing", "chest tightness", "cough"],
+      "severity": 4,
+      "description": "A flare-up of airway inflammation causing breathing difficulty."
+    },
+    {
+      "name": "Allergic Rhinitis",
+      "specialist": "ENT Specialist",
+      "symptoms": ["sneezing", "runny nose", "itchy eyes", "congestion"],
+      "severity": 1,
+      "description": "An allergic reaction causing nasal and eye irritation."
+    },
+    {
+      "name": "Urinary Tract Infection",
+      "specialist": "Urologist",
+      "symptoms": ["burning urination", "frequent urination", "abdominal pain", "fever"],
+      "severity": 2,
+      "description": "A bacterial infection of the urinary tract."
+    },
+    {
+      "name": "Skin Allergy / Dermatitis",
+      "specialist": "Dermatologist",
+      "symptoms": ["rash", "itching", "redness", "swelling"],
+      "severity": 1,
+      "description": "Skin inflammation triggered by an irritant or allergen."
+    },
+    {
+      "name": "Anxiety / Panic Episode",
+      "specialist": "Psychiatrist",
+      "symptoms": ["rapid heartbeat", "shortness of breath", "sweating", "dizziness", "chest tightness"],
+      "severity": 2,
+      "description": "An episode of intense fear with physical symptoms, not cardiac in origin."
+    },
+    {
+      "name": "Stroke Warning Signs",
+      "specialist": "Neurologist",
+      "symptoms": ["sudden weakness", "slurred speech", "facial drooping", "vision changes", "confusion"],
+      "severity": 5,
+      "description": "Possible signs of a stroke — always a medical emergency."
+    },
+    {
+      "name": "Tension Headache",
+      "specialist": "General Physician",
+      "symptoms": ["headache", "neck stiffness", "fatigue"],
+      "severity": 1,
+      "description": "A common, mild headache often related to stress or posture."
+    }
+  ]
+}

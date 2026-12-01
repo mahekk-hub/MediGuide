@@ -1,0 +1,10 @@
+{
+  "hospitals": [
+    { "name": "City Care Urgent Clinic", "distance_km": 0.9, "specialties": ["General Physician", "Urologist", "Gastroenterologist"], "address": "3 Market Street, Tambaram", "phone": "+914422887766", "er": false },
+    { "name": "Sunrise General Hospital", "distance_km": 1.2, "specialties": ["General Physician", "General Surgeon"], "address": "12 MG Road, Tambaram", "phone": "+914423456789", "er": true },
+    { "name": "Green Valley Multispecialty", "distance_km": 1.8, "specialties": ["Pulmonologist", "ENT Specialist", "Dermatologist", "General Physician"], "address": "22 Park Avenue, Chromepet", "phone": "+914422119988", "er": true },
+    { "name": "Chennai Heart Institute", "distance_km": 2.4, "specialties": ["Cardiologist"], "address": "45 Anna Salai, Chennai", "phone": "+914423451122", "er": true },
+    { "name": "Lakeside Neuro Center", "distance_km": 3.1, "specialties": ["Neurologist"], "address": "8 Lake View Street, Chennai", "phone": "+914422334455", "er": false },
+    { "name": "Wellness Psychiatry & Behavioral Health", "distance_km": 4.0, "specialties": ["Psychiatrist"], "address": "19 Hilltop Road, Chennai", "phone": "+914422993344", "er": false }
+  ]
+}
