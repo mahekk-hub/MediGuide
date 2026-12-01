@@ -20,7 +20,7 @@ persisted to a database per logged-in user.
 ## Project structure
 
 ```
-AI-Symptom-Checker/
+MediGuide/
 │
 ├── frontend/          Static HTML/CSS/JS client (no build step required)
 ├── backend/            Flask REST API + SQLite database
@@ -41,7 +41,7 @@ See the full tree breakdown at the bottom of this file.
 
 ```bash
 cd backend
-python -m venv venv && source venv/bin/activate   # optional but recommended
+python -m venv venv && venv\Scripts\activate  # optional but recommended
 pip install -r requirements.txt
 python main.py
 ```
@@ -149,7 +149,7 @@ environment variable so they never touch your real `app.db`.
 ## Full directory tree
 
 ```
-AI-Symptom-Checker/
+MediGuide/
 │
 ├── frontend/
 │   ├── index.html          Symptom entry
