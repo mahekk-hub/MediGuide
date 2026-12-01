@@ -29,6 +29,7 @@ from backend.routes.urgency import urgency_bp
 
 
 def create_app():
+    init_db()
     app = Flask(__name__)
 
     app.register_blueprint(auth_bp)
@@ -66,6 +67,5 @@ def create_app():
 app = create_app()
 
 if __name__ == "__main__":
-    init_db()
     port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=True)
+    app.run(host="0.0.0.0", port=port, debug=False)
